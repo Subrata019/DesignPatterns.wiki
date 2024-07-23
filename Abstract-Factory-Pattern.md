@@ -1,9 +1,9 @@
 The Abstract Factory Pattern is a creational design pattern that provides an interface for creating families of related or dependent objects without specifying their concrete classes. This pattern is particularly useful when the system needs to be independent of how its objects are created, composed, and represented, and when families of related objects are designed to be used together.
  
 ## Benefits of the Abstract Factory Pattern
-* Encapsulation of Object Creation: The pattern encapsulates the creation of families of related objects.
-* Consistency Among Products: Ensures that related products are used together.
-* Interchangeability of Product Families: Makes it easy to change the product family without altering the client code.
+* **Encapsulation of Object Creation:** The pattern encapsulates the creation of families of related objects.
+* **Consistency Among Products:** Ensures that related products are used together.
+* **Interchangeability of Product Families:** Makes it easy to change the product family without altering the client code.
  
 ## When to Use the Abstract Factory Pattern
 The Abstract Factory Pattern is particularly useful in several scenarios where flexibility, consistency, and decoupling of object creation are essential. Here are some situations where you should consider using the Abstract Factory Pattern:
@@ -14,16 +14,16 @@ The Abstract Factory Pattern is particularly useful in several scenarios where f
 * **Avoiding Tight Coupling:** When you want to decouple the code that creates and uses objects from the code that implements these objects. Example: Decoupling business logic from database access logic to allow easy swapping of database implementations.
  
 ## Advantages of Using the Abstract Factory Pattern
-* Encapsulation of Object Creation: Encapsulates the creation of a family of products, providing a cleaner and more maintainable codebase.
-* Enforcing Consistency: Ensures that products from the same family are used together, promoting consistency.
-* Increased Flexibility: Makes it easy to introduce new product families without altering existing code.
-* Improved Testability: Facilitates testing by allowing the injection of mock or stub factories.
+* **Encapsulation of Object Creation:** Encapsulates the creation of a family of products, providing a cleaner and more maintainable codebase.
+* **Enforcing Consistency:** Ensures that products from the same family are used together, promoting consistency.
+* **Increased Flexibility:** Makes it easy to introduce new product families without altering existing code.
+* **Improved Testability:** Facilitates testing by allowing the injection of mock or stub factories.
  
 ## Example Use Cases
-* Graphical User Interface (GUI) Libraries: A GUI library that supports multiple look-and-feel standards (e.g., Windows, macOS) can use abstract factories to create components.
-* Cross-Platform Development: Applications that need to run on multiple platforms (e.g., Windows, Linux, macOS) can use abstract factories to manage platform-specific behaviour.
-* Database Connections: An application that supports multiple types of databases (e.g., SQL, NoSQL) can use abstract factories to create database connections and queries.
-* Plugin Architectures: Systems that support plugins can use abstract factories to create instances of plugins, ensuring that they conform to the required interfaces and behaviours.
+* **Graphical User Interface (GUI) Libraries:** A GUI library that supports multiple look-and-feel standards (e.g., Windows, macOS) can use abstract factories to create components.
+* **Cross-Platform Development:** Applications that need to run on multiple platforms (e.g., Windows, Linux, macOS) can use abstract factories to manage platform-specific behaviour.
+* **Database Connections:** An application that supports multiple types of databases (e.g., SQL, NoSQL) can use abstract factories to create database connections and queries.
+* **Plugin Architectures:** Systems that support plugins can use abstract factories to create instances of plugins, ensuring that they conform to the required interfaces and behaviours.
  
 While the Abstract Factory Pattern provides many benefits, it also has several potential pitfalls and challenges that developers should be aware of. Understanding these can help in making informed decisions about when and how to use the pattern effectively.
  
