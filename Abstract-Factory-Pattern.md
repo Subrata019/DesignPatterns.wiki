@@ -84,4 +84,4 @@ Despite these pitfalls, the Abstract Factory Pattern is often the right choice i
 In summary, while the Abstract Factory Pattern has several pitfalls, careful consideration, and thoughtful application can mitigate these issues, allowing the pattern to provide its intended benefits in suitable scenarios.
 
 ## Class Diagram of Abstract Factory Pattern Example
-![Abstract Factory Pattern](https://github.com/user-attachments/assets/649bfa93-e270-4e46-8a8e-54a9cff49f4b)
+![Abstract Factory Pattern](https://github.com/user-attachments/assets/b9a7afd5-2687-4c80-aaa1-d1b6d66f8cc7)
