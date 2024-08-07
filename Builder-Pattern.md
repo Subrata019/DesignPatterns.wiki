@@ -84,4 +84,5 @@ Learning Curve | Developers who are   not familiar with the Builder pattern migh
 By being mindful of these potential pitfalls and following best practices, you can effectively leverage the Builder pattern while minimizing its drawbacks.
  
 ## Class Diagram of Abstract Factory Pattern Example
+![Builder Pattern](https://github.com/user-attachments/assets/b8228a39-733a-4a87-8888-18aa1a96cf29)
 
