@@ -1,4 +1,3 @@
-# Builder Pattern
 The Builder pattern is a design pattern used in object-oriented programming to construct complex objects step by step. This pattern separates the construction of a complex object from its representation, allowing the same construction process to create different representations.
  
 ## Key Concepts
